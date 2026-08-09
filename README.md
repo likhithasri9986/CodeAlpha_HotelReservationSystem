@@ -1,77 +1,97 @@
+# 🏨 Hotel Reservation System
 
-# HotelReservationSystem
+## Introduction
 
-## Project Overview
+A professional console-based hotel reservation application for the CodeAlpha Java Programming Internship. The system uses OOP design to support room search, bookings, cancellations, payment simulation, and CSV-based persistence.
 
-HotelReservationSystem is a simple, console-based sample application implemented for the CodeAlpha Internship — Java Programming (Task 4: Hotel Reservation System). The application demonstrates an object-oriented Java program that handles room listing, searching, booking, payment simulation, reservation management and file-based persistence.
+## Status
 
-This project is an educational sample and is NOT a production or real-world hotel booking system. Payment is simulated and no real payment networks are used.
+![Java](https://img.shields.io/badge/Java-25-blue)
+![Maven](https://img.shields.io/badge/Maven-3.9+-brightgreen)
+![OOP](https://img.shields.io/badge/OOP-Yes-orange)
+![Console](https://img.shields.io/badge/Console-App-lightgrey)
+![File I/O](https://img.shields.io/badge/File%20I%2FO-CSV-yellow)
 
-## Key Features
+---
 
-- View all hotel rooms with category, price and availability
-- Search available rooms for a given date range and optional category
-- Book a room with guest name, phone and email, and check-in/check-out dates
-- Calculate number of nights and total booking amount (price-per-night × nights)
+## 📌 About the Project
+
+This project lets users view hotel rooms, search availability, create and cancel reservations, and view booking details. It stores room and reservation data in CSV files so application state persists between runs.
+
+> Payment is simulated in the application and no real payment gateway is used.
+
+---
+
+## ✨ Features
+
+- View all hotel rooms with category, price, and availability
+- Search available rooms by date range and category
+- Book rooms with guest name, phone, email, room number, and dates
+- Calculate nights and total booking amount automatically
 - Generate a unique reservation ID for each booking
-- Simulate payment (UPI, Card, Cash) — clearly simulated, not real
-- View reservation details and list all reservations
-- Cancel reservations (reservation status set to CANCELLED and room availability updated)
-- Persistent storage using simple CSV files under `data/`
+- Simulate payment methods: UPI, Card, Cash
+- View reservation details
+- List all reservations
+- Cancel reservations and restore room availability
+- Persist rooms and reservations using CSV files
 
-## Room Categories
+---
 
-- STANDARD
-- DELUXE
-- SUITE
+## 🔄 Reservation Workflow
 
-## Booking Process (console)
+1. Choose dates to search available rooms.
+2. Select a room by room number.
+3. Enter guest name, phone, and email.
+4. Confirm check-in and check-out dates.
+5. Review calculated nights and total cost.
+6. Select a simulated payment method.
+7. Save the reservation and view order details.
 
-1. Choose `Book a Room` from the main menu.
-2. Enter guest details (name, phone, email).
-3. Provide room number and check-in/check-out dates (YYYY-MM-DD).
-4. The system validates input, checks availability, computes nights and total.
-5. Select a payment method (UPI / Card / Cash). Payment is simulated.
-6. On simulated success the reservation is confirmed and saved to disk; on failure, the reservation remains pending.
+---
 
-## Cancellation
+## 💳 Payment Simulation
 
-- Select `Cancel Reservation` from the menu and provide the reservation ID.
-- The reservation status will be changed to `CANCELLED`, and the room availability will be updated and saved.
+- The payment flow is simulated in `PaymentService`.
+- No real payment gateway or external network connection is used.
+- Card payments include a simple simulated success/failure outcome.
 
-## Payment Simulation
+---
 
-- Payment is simulated inside the app (`PaymentService`).
-- No external payment gateways or networks are contacted. Card payments include a small simulated chance of failure to demonstrate handling of failed payments.
+## 💾 Data Persistence
 
-## Persistence (File I/O)
+The application uses CSV files under `data/`:
 
-- Rooms and reservations are stored as semicolon-separated CSV files in the `data/` directory:
-  - `data/rooms.csv`
-  - `data/reservations.csv`
-- On startup the app loads these files. If room data is missing, a set of sample rooms is seeded automatically and saved.
+- `data/rooms.csv`
+- `data/reservations.csv`
 
-## OOP Concepts Used
+On startup, saved room and reservation data are loaded. If room data is missing, sample rooms are seeded automatically.
 
-- Encapsulation: private fields with getters/setters in model classes (`Room`, `Guest`, `Reservation`).
-- Abstraction & Separation of concerns: `HotelService` (business logic), `PaymentService` (payment simulation), `FileManager` (persistence), `InputValidator` (validation), `Main` (UI). 
-- Use of `enum` types: `RoomCategory`, `ReservationStatus`, `PaymentMethod`, `PaymentStatus`.
+---
 
-## Technologies
+## 🧱 Technology & Architecture
 
-- Java (configured for Java 26 in the project build)
-- Apache Maven (build tool)
+The application is organized with clear responsibilities:
 
-> Note: The project is configured and compiled with Java 26. The README reflects the actual project configuration.
+- `Main.java` — console menu and user interaction
+- `HotelService.java` — booking, search, cancellation, and reservation logic
+- `PaymentService.java` — payment simulation
+- `FileManager.java` — CSV persistence
+- `InputValidator.java` — input validation
+- `Room.java`, `Guest.java`, `Reservation.java` — core data models
+- `RoomCategory`, `ReservationStatus`, `PaymentMethod`, `PaymentStatus` — enums for structured values
 
-## Project Structure
+---
 
+## 📂 Project Structure
+
+```text
 HotelReservationSystem/
 ├── pom.xml
 ├── README.md
 ├── data/
 │   ├── rooms.csv
 │   └── reservations.csv
+├── Screenshots
 └── src/
     └── main/
         └── java/
@@ -80,74 +100,85 @@ HotelReservationSystem/
                     └── hotel/
                         ├── Main.java
                         ├── model/
-                        │   ├── Room.java
                         │   ├── Guest.java
-                        │   └── Reservation.java
+                        │   ├── Reservation.java
+                        │   └── Room.java
                         ├── service/
                         │   ├── HotelService.java
                         │   └── PaymentService.java
                         └── util/
                             ├── FileManager.java
                             └── InputValidator.java
+```
 
-## How to Build and Run
+---
 
-Prerequisites:
-- Java 26 JDK installed
-- Apache Maven 3.9+
+## 🛠️ Technologies Used
 
-Build and run from project root:
+| Technology | Purpose |
+| --- | --- |
+| Java 25 | Application runtime and logic |
+| Maven | Build and execution |
+| Console | User interface |
+| CSV / File I/O | Persistence storage |
+| OOP | Structured, maintainable design |
+
+---
+
+## ▶️ How to Run
 
 ```bash
+git clone <repository-url>
+cd HotelReservationSystem
+java -version
 mvn clean compile
 mvn exec:java
 ```
 
-The application runs in the console and displays a numbered menu.
+---
 
-## Screenshots
+## 🧪 Testing
 
-### Main Menu
-![Main Menu](Screenshots/0-main-menu.png)
+Verified functionality present in the project:
 
-### Room List
-![Room List](Screenshots/1-room-list.png)
-
-### Available Rooms
-![Available Rooms](Screenshots/2-available-rooms.png)
-
-### Room Search
-![Room Search](Screenshots/3-room-search.png)
-
-### All Reservations
-![All Reservations](Screenshots/4-all_reservations.png)
-
-### Reservation Details
-![Reservation Details](Screenshots/5-reservation-details.png)
-
-### Cancellation
-![Cancellation](Screenshots/6-cancellation.png)
-
-
-## Testing Performed
-
-- `mvn clean compile` — project compiles successfully.
-- Manual console tests executed: viewing rooms, searching availability, creating reservations, viewing reservation details, cancelling reservations, and verifying CSV persistence under `data/`.
-- Basic input validation checkpoints for name, phone, email, and date parsing.
-
-## Future Enhancements (non-required)
-
-- More robust CSV handling / escaping for user input containing separators.
-- Per-date availability calendar rather than a single `available` flag.
-- Unit tests and integration tests.
-- Better console UI/formatting and confirmation prompts.
-
-## Author
-
-- Prepared for CodeAlpha Internship — Java Programming (Task 4: Hotel Reservation System)
-- Author: (Your Name Here)
+- Room listing
+- Available room search
+- Booking with guest details and date validation
+- Reservation details display
+- Reservation cancellation
+- Payment simulation
 
 ---
 
-If you want, I can add a small example test script or package the project into a ZIP for submission.
+## 📸 Screenshots
+
+| View | Screenshot |
+| --- | --- |
+| Main Menu | ![Main Menu](Screenshots/0-main-menu.png) |
+| Room List | ![Room List](Screenshots/1-room-list.png) |
+| Available Rooms | ![Available Rooms](Screenshots/2-available-rooms.png) |
+| Room Search | ![Room Search](Screenshots/3-room-search.png) |
+| All Reservations | ![All Reservations](Screenshots/4-all_reservations.png) |
+| Reservation Details | ![Reservation Details](Screenshots/5-reservation-details.png) |
+| Cancellation | ![Cancellation](Screenshots/6-cancellation.png) |
+
+---
+
+## 🚀 Future Enhancements
+
+- Database integration for durable storage
+- Real payment gateway integration
+- GUI or web interface
+- User authentication and booking accounts
+- Email confirmation for reservations
+
+---
+
+## 👩‍💻 Author
+
+B Likhitha Sri
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
 
