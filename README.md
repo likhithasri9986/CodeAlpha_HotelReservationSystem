@@ -105,36 +105,29 @@ mvn exec:java
 
 The application runs in the console and displays a numbered menu.
 
-## Example Console Output
+## Screenshots
 
-An example snippet of the main menu and a booking flow:
+### Main Menu
+![Main Menu](Screenshots/0-main-menu.png)
 
-```
-========================================
-       HOTEL RESERVATION SYSTEM
-========================================
-1. View All Rooms
-2. Search Available Rooms
-3. Book a Room
-4. View All Reservations
-5. View Reservation Details
-6. Cancel Reservation
-7. Exit
-========================================
-Enter choice: 3
-Guest name: Alice Example
-Phone number: +1234567890
-Email: alice@example.com
-Room number: 101
-Check-in date (YYYY-MM-DD): 2026-09-01
-Check-out date (YYYY-MM-DD): 2026-09-03
-Booking amount: 160.0
-Select payment method: 1. UPI  2. CARD  3. CASH
-1
-Processing payment of $160.00 via UPI
-Payment successful. Reservation confirmed.
-Reservation ID: 7f9b2b5a-...-e3a2
-```
+### Room List
+![Room List](Screenshots/1-room-list.png)
+
+### Available Rooms
+![Available Rooms](Screenshots/2-available-rooms.png)
+
+### Room Search
+![Room Search](Screenshots/3-room-search.png)
+
+### All Reservations
+![All Reservations](Screenshots/4-all_reservations.png)
+
+### Reservation Details
+![Reservation Details](Screenshots/5-reservation-details.png)
+
+### Cancellation
+![Cancellation](Screenshots/6-cancellation.png)
+
 
 ## Testing Performed
 
