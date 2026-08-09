@@ -6,7 +6,7 @@ A professional console-based hotel reservation application. The system uses OOP 
 
 ## Status
 
-![Java](https://img.shields.io/badge/Java-25-blue)
+![Java](https://img.shields.io/badge/Java-26.0.2-blue)
 ![Maven](https://img.shields.io/badge/Maven-3.9+-brightgreen)
 ![OOP](https://img.shields.io/badge/OOP-Yes-orange)
 ![Console](https://img.shields.io/badge/Console-App-lightgrey)
@@ -117,7 +117,7 @@ HotelReservationSystem/
 
 | Technology | Purpose |
 | --- | --- |
-| Java 25 | Application runtime and logic |
+| Java 26.0.2 | Application runtime and logic |
 | Maven | Build and execution |
 | Console | User interface |
 | CSV / File I/O | Persistence storage |
@@ -190,7 +190,9 @@ Verified functionality present in the project:
 
 B Likhitha Sri
 Computer Science Student
+
 Developed as a part of CodeAlpha Java Programming Internship
+
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
