@@ -189,6 +189,7 @@ Verified functionality present in the project:
 ## 👩‍💻 Author
 
 B Likhitha Sri
+
 Computer Science Student
 
 Developed as a part of CodeAlpha Java Programming Internship
