@@ -2,7 +2,7 @@
 
 ## Introduction
 
-A professional console-based hotel reservation application for the CodeAlpha Java Programming Internship. The system uses OOP design to support room search, bookings, cancellations, payment simulation, and CSV-based persistence.
+A professional console-based hotel reservation application. The system uses OOP design to support room search, bookings, cancellations, payment simulation, and CSV-based persistence.
 
 ## Status
 
@@ -127,13 +127,25 @@ HotelReservationSystem/
 
 ## ▶️ How to Run
 
-```bash
-git clone <repository-url>
-cd HotelReservationSystem
+### 1. Clone the repository
+
+git clone https://github.com/likhithasri9986/CodeAlpha_HotelReservationSystem.git
+
+### 2. Navigate to the project
+
+cd CodeAlpha_HotelReservationSystem
+
+### 3. Check Java version
+
 java -version
+
+### 4. Compile the project
+
 mvn clean compile
+
+### 5. Run the application
+
 mvn exec:java
-```
 
 ---
 
@@ -177,7 +189,8 @@ Verified functionality present in the project:
 ## 👩‍💻 Author
 
 B Likhitha Sri
-
+Computer Science Student
+Developed as a part of CodeAlpha Java Programming Internship
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
