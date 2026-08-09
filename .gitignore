@@ -1,0 +1,37 @@
+# Maven build output
+/target/
+
+# Eclipse files
+/.classpath
+/.project
+/.settings/
+
+# IntelliJ IDEA files
+/.idea/
+*.iml
+
+# VS Code settings
+/.vscode/
+
+# Build and IDE temporary files
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# MacOS files
+.DS_Store
+
+# Windows thumbnail cache
+Thumbs.db
+
+# Maven wrapper files if generated
+/mvnw
+/mvnw.cmd
+
+# Keep source, README, pom.xml, data files, and project assets tracked
+!README.md
+!pom.xml
+!data/
+!src/

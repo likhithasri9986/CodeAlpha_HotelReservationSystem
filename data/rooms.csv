@@ -1,0 +1,7 @@
+roomNumber;category;pricePerNight;available
+101;STANDARD;80.00;false
+102;STANDARD;85.00;true
+201;DELUXE;120.00;true
+202;DELUXE;125.00;true
+301;SUITE;200.00;true
+302;SUITE;220.00;true

@@ -1,0 +1,3 @@
+reservationId;guestName;guestPhone;guestEmail;roomNumber;category;checkIn;checkOut;nights;pricePerNight;totalAmount;paymentMethod;paymentStatus;reservationStatus
+b2ba7d96-0b2a-4068-a7c6-c0f979a65d4a;Antony;9853678940;antony123@gmail.com;101;STANDARD;2026-08-18;2026-08-20;2;80.00;160.00;UPI;SUCCESS;CANCELLED
+bfde2c9b-2812-4b08-b307-029d38ccf7dc;Antony;9853678940;antony123@gmail.com;101;STANDARD;2026-08-18;2026-08-20;2;80.00;160.00;UPI;SUCCESS;CONFIRMED
